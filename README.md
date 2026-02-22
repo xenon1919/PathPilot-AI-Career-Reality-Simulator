@@ -1,4 +1,4 @@
-# 🚀 PathPilot --- AI Career Reality Simulator
+# 🚀 PathPilot - AI Career Reality Simulator
 
 ## 🧠 Problem
 
@@ -107,3 +107,4 @@ streamlit run app.py
 ## 📄 License
 
 This project is open-source and available under the MIT License.
+
